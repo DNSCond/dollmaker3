@@ -131,7 +131,7 @@ $mainSize = $size . ($pfpMode ? "\x20class=size512" : '') ?>
             $c = $GLOBALS['canonicalized_serialized'] ?></DETAILS>
         <DETAILS class='presel padding-right'><?= "<summary>Big Image</summary>" .
             "<img src=img/$c $size alt='the result' id=main-img>" ?></DETAILS>
-        <DETAILS class='presel padding-right' OPEN>
+        <DETAILS class='presel padding-right'>
             <summary>Advanced Create your own style</summary>
             <label for=TEXTAREA>Custom SVG Path (width is 800, height is 1280):</label>
             <div><TEXTAREA id=TEXTAREA rows=20></TEXTAREA></div>
