@@ -744,6 +744,25 @@ $colors = [
                 ], ['sleeves' => '#fffe0d', 'shirt' => '#ffb40b',
                         'pants' => '#ff3c02', 'skin' => '#f7c04b',
 //https://www.pixiv.net/en/artworks/164634
+                ], ['petal-outer' => '#612690',
+                        'petal-outer-outline' => '#26073d',
+                        'petal-inner' => '#d775ff',
+                        'petal-inner-outline' => '#8a24b3',
+                        'petal-stripes' => '#ffffff',
+                        'petal-collar' => '#de8fbd',
+                        'petal-skin' => '#808080',
+                        'petal-skin-outline' => '#3d3d3d',
+                        'petal-winder' => '#fde686',
+                        'petal-winder-outline' => '#f1c134',
+                        'petal-winder-blue' => '#84d1fb',
+                        'petal-winder-blue-outline' => '#37bdfe',
+                        'petal-hair' => '#333331',
+                        'petal-hair-outline' => '#000000',
+                        'petal-crown' => '#e4e607',
+                        'petal-crown-outline' => '#a4af15',
+                        'petal-crown-ring' => '#f187dc',
+                        'petal-crown-blue' => '#b5e1f4',
+// https://www.deviantart.com/kittythenerd/art/Princess-Clover-Petal-723433991
                 ], ['anotherpink' => '#fe9de2', // pix:149084396
                 ], ['red-BG' => '#ff0004',
                         'red-stripe' => '#000000',
@@ -1048,15 +1067,10 @@ function colors($name, $array): void
     $zero_split = 0;
     echo "<div class=line-height><h2>$name</h2>\n";
     foreach ($array as $innerArray) {
-        if ($zero_split++ !== 0) echo "<div class=padding2></div>";
+        if ($zero_split++ !== 0) echo "<HR>";
         foreach ($innerArray as $key => $val) {
             $key = htmlspecialchars12($key);
-            $val = strtolower($val);/*
-            echo "<div class='xmlhttp' style='background-color:$val;'><span>";
-            echo (++$index) . " =&gt; &quot;$key&quot; =&gt; &quot;$val&quot;; ";
-            //$vl = strtolower(str_replace('#', '0x', "$val"));echo
-            //(preg_match('/^0x/', "$vl") == 1 ? cbyte(hexdec($vl)) : '');
-            echo "</span></div>\n";*/
+            $val = strtolower($val);
             /** @noinspection CssUnresolvedCustomProperty */
             $innerHTML = "<template shadowrootmode=open><link rel=stylesheet href=inner.css>" .
                     "<div class=outer data-val=$val><span class=inner><slot></slot></span></div>";
@@ -1076,7 +1090,7 @@ if (array_key_exists('colors', $_GET)) {
 } else {
     $array = $colors['mycolors'];
 }
-create_head3($title = "$name( car's color schema)", [
+create_head3($title = "$name (car's color schema)", [
         'linktags' => [['preload', 'inner.css']],
         'base' => '/dollmaker3/colors/',
 ]) ?>

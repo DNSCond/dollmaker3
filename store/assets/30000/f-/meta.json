@@ -1,0 +1,6 @@
+{
+  "name": "Traffic Light",
+  "cost": 0, "options": [
+    "Red", "Orange", "Green"
+  ], "BaseBodyName": "traffician"
+}

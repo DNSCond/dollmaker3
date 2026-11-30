@@ -3,14 +3,14 @@
 }
 
 .outer {
-    margin: 0.25em;
+    margin: 0.25rem;
     border: 2px solid gray;
     display: inline-block;
     /*noinspection CssInvalidPropertyValue,CssInvalidFunction*/
     background-color: attr(data-val type(<color>));
     width: 40ch;
-    height: 5em;
-    padding: 0.7em;
+    height: 5rem;
+    padding: 0.7rem;
     box-sizing: border-box;
 }
 
@@ -18,24 +18,19 @@
 .inner {
     background-color: var(--backColor, #ffffff);
     color: var(--textColor, #000000);
-    padding: 0.1em;
-}
-
-.padding2 {
-    padding: 1em;
-    box-sizing: border-box;
+    padding: 0.1rem;
 }
 
 .main {
-    margin: 0 0 0 1em;
-    width: calc(100% - 2em);
+    margin: 0 0 0 1rem;
+    width: calc(100% - 2rem);
     box-sizing: border-box;
 }
 
 .margin-bottom {
-    margin-bottom: 0.5em;
+    margin-bottom: 0.5rem;
 }
 
 .line-height {
-    line-height: 1.95em
+    line-height: 1.95rem
 }
