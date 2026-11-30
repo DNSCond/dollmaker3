@@ -131,6 +131,15 @@ $mainSize = $size . ($pfpMode ? "\x20class=size512" : '') ?>
             $c = $GLOBALS['canonicalized_serialized'] ?></DETAILS>
         <DETAILS class='presel padding-right'><?= "<summary>Big Image</summary>" .
             "<img src=img/$c $size alt='the result' id=main-img>" ?></DETAILS>
+        <DETAILS class='presel padding-right' OPEN>
+            <summary>Advanced Create your own style</summary>
+            <label for=TEXTAREA>Custom SVG Path (width is 800, height is 1280):</label>
+            <div><TEXTAREA id=TEXTAREA rows=20></TEXTAREA></div>
+            <label for=color-ratserizer>Color: </label>
+            <input id=color-ratserizer size=7 value=#00587d TYPE='<?= $type ?>' REQUIRED pattern=^#[a-f0-9]{6}$>
+            <button type=button id=rasterize>rasterize</button>
+            <SCRIPT src=statics/nomodule.js async></SCRIPT>
+        </DETAILS>
     </form>
 </div>
 <SCRIPT type=module src=statics/index.js></SCRIPT>

@@ -180,3 +180,7 @@ character-display .store-img {
     max-width: 100%;
     height: 100%;
 }
+
+#TEXTAREA {
+    width: 80%;
+}
