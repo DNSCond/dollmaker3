@@ -29,3 +29,4 @@ document.getElementById('rasterize').addEventListener('click',
             }, 1000);
             return promise;
         }));
+//

@@ -5,7 +5,11 @@ use function Helpers\Getters\isPresent;
 
 require_once "getColor.php";
 require_once "BinaryHelper.php";
-const maxAssetCount = 50, ColorConstantIndex = 10;
+const maxAssetCount = 50, ColorConstantIndex = 10,
+legacies = array(1 => true, 2 => true, 3 => true, 4 => true, 5 => true, 6 => true, 7 => true, 200 => true,
+    201 => true, 202 => true, 203 => true, 204 => true, 205 => true, 2000 => true, 2001 => true, 2002 => true,
+    2003 => true, 2004 => true, 2015 => true, 2016 => true, 2017 => true, 3000 => true, 3001 => true, 3002 => true,
+    3003 => true, 3004 => true, 5000);
 
 class AssetHelper
 {
@@ -95,7 +99,13 @@ class AssetHelper
         $canonicalColorIndex = 0;
         $assetCount = count($new);
         $colors = $this->getComputedColors();
-        usort($new, fn($le, $ri) => $le['id'] - $ri['id']);
+        usort($new, function ($le, $ri) {
+            $leIsLegacy = array_key_exists("{$le['id']}", legacies);
+            $riIsLegacy = array_key_exists("{$ri['id']}", legacies);
+            if ($leIsLegacy ^ $riIsLegacy) return $riIsLegacy ? +1 : -1;
+            if ($leIsLegacy & $riIsLegacy) return $le['id'] - $ri['id'];
+            return $ri['id'] - $le['id'];
+        });
         $canonicalized = new BinaryView((ColorConstantIndex * 4) + 2 + 1 + ($assetCount * 3));
         foreach ($colorList as $name) {
             $colorInt = normalizeColor($colors[$name]);
