@@ -13,7 +13,7 @@
             $RightX = $xoffset + $w - $width;
             $DownY = $h - $width;
             return "\n" . <<<SVG
-            <rect x="0" y="0" width="$width" height="1280" class="wall left"/>
+            <rect x="$xoffset" y="0" width="$width" height="1280" class="wall left"/>
             <rect x="$RightX" y="0" width="$width" height="1280" class="wall right"/>
             <rect x="0" y="$DownY" width="800" height="$width" class="wall down"/>
             <rect x="0" y="0" width="800" height="$width" class="wall up"/>

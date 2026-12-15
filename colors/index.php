@@ -1096,7 +1096,7 @@ create_head3($title = "$name (car's color schema)", [
 ]) ?>
 <script type=application/json is=output-script><?= json_encode($colors) ?></script>
 <div class="divs nav-home main">
-    <!--Regular:null; BG: 65,10%; EYES: 49,80%; Pants: 39,61%; dark: 25,10%; -->
+    <!--Regular:null; BG: 65.10%; EYES: 49.80%; Pants: 39.61%; dark: 25.10%; -->
     <!--width="1920" height="1080"; width="800" height="1280"; width="2765" height="1620"; -->
     <h1 class=margin-bottom><?= htmlspecialchars12($title) ?></h1>
     <!--<script type=module src='<?= 'ColorBadge.js' ?>'></script>-->

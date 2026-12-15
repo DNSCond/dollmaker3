@@ -80,6 +80,7 @@ $Favicar_offsetY = 0;
 $Favicar_multiplySize = 16;
 $Favicar_offsetX = $xoffset;
 $GLOBALS['Fv_offsetY'] = 0;
+$GLOBALS['xoffset'] = $xoffset;
 $GLOBALS['Fv_multiplySize'] = 16;
 $GLOBALS['Fv_offsetX'] = $xoffset ?>
 <svg width="<?= $w ?>" height="<?= $h ?>"

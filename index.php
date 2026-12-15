@@ -58,6 +58,7 @@ echo "</div><div class=divs><h2 class='store-header preset-h2'>Presets</h2>" . (
             'Peasant' => 'v2u._wR9Zf8EfWX_ueH8_6Ro6P9QcLT_iWTE_wDx_f-kaOj_iWTE_wAAAAQAAggAAIsTAA',
             'cruft' => 'v2u._3VN1f8szeD_ueH8__GYTP_obVT_MDm9_zgYzP_xmEz_PDw8_wAAAAQAAgkAAIwTAA',
             'new-phase' => 'v2u._wBF_f80JNH_ueH8_wBF_f8AGGX_ABFA_wDx_f8AIXz_QC0A_wAAAAQABLgLAI0TAC0jAMBdAA',
+            'v2u.__111f_4_Yz_ueH8_31YAP-ZRIH_mUSB_wDx_f99WAD_IBQA_wAAAAQAA7sLAC4jAI0TAA'
         ); // f4e0f0; 78bdf8
         $output = array();
         foreach ($array as $name => $href) $output[] = "<div class=store-div><div" .
